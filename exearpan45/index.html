@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f7f5f0">
-  <meta name="color-scheme" content="light">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2718%27 fill=%27%2317191d%27/%3E%3Ctext x=%2732%27 y=%2743%27 text-anchor=%27middle%27 font-size=%2734%27 font-family=%27Arial%27 font-weight=%27700%27 fill=%27%23d9f36a%27%3EA.%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#050609">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/svg+xml" href="assets/arpan-logo.svg">
   <meta name="description" content="Portfolio of Arpan Goswami, an aspiring web developer and student exploring web development, programming and practical digital projects.">
   <link rel="canonical" href="https://exearpan45.github.io/exearpan45/">
   <meta property="og:type" content="website">
@@ -26,6 +26,55 @@
     @media(max-width:820px){.approach-grid{grid-template-columns:1fr 1fr}.explore-grid{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr;gap:20px;padding-top:145px}.hero-art{min-height:390px}.art-card{max-width:360px}.hero:before{right:-200px}.section-head{align-items:start;flex-direction:column}.about-grid{grid-template-columns:1fr}.about-main{min-height:260px}}
     @media(max-width:650px){.approach-grid{grid-template-columns:1fr}.explore-grid{grid-template-columns:1fr}.wrap{width:min(100% - 34px,1160px)}.nav{height:68px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:68px;left:17px;right:17px;padding:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{display:block;padding:12px}.nav-cta{display:none}.hero{min-height:auto;padding:125px 0 65px}.hero-meta{gap:16px;flex-wrap:wrap}.hero-art{min-height:330px}.art-card{max-width:290px;border-radius:26px}.art-card:before{width:240px;height:240px;left:28px;top:35px}.monogram{font-size:7rem}.art-sticker{width:76px;height:76px;font-size:.62rem;right:-4px}.section{padding:72px 0}.project-grid,.skills{grid-template-columns:1fr}.project-visual{height:185px}.project-body p{min-height:0}.footer{flex-direction:column}.contact-panel:after{right:-240px}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+    :root{--paper:#050609;--ink:#f2f5f7;--muted:#969eaa;--line:#202630;--blue:#b6ff45;--blue-soft:#1c2811;--lime:#b6ff45;--coral:#00c8ff;--card:#0d1117;--shadow:0 24px 80px rgba(0,0,0,.48);--radius:22px}
+    body{background:radial-gradient(ellipse at 80% 0%,rgba(35,66,115,.18),transparent 34%),#050609;color:var(--ink)}
+    .site-header{background:rgba(5,6,9,.82);border-color:#1a2029}
+    .brand{display:flex;align-items:center;gap:9px;color:#f7f9fb}.brand-logo{width:34px;height:34px;border-radius:50%}.brand-dot{color:var(--lime)}
+    .nav-links a{color:#a6afbb}.nav-links a:hover,.nav-links a.active{color:var(--lime)}
+    .nav-cta,.button{border-color:#303944}.nav-cta{background:var(--lime);color:#080b06}.button.primary{background:var(--lime);border-color:var(--lime);color:#080b06}.button.secondary{background:#10151c;border-color:#303944;color:#f3f6f8}
+    .hero{min-height:760px}.hero:before{background:radial-gradient(circle,rgba(0,200,255,.16),rgba(0,200,255,0) 68%)}
+    .hero-label{background:#0d1417;border-color:#29352b;color:#c6d0d7}.pulse{background:var(--lime);box-shadow:0 0 0 5px rgba(182,255,69,.12)}
+    h1 .surname{background:linear-gradient(100deg,#b6ff45,#00c8ff 75%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-description,.section-head p,.about-side p,.skill span,.project-body p,.journey-item p{color:var(--muted)}
+    .hero-kicker,.eyebrow,.project-kicker{color:var(--lime)}
+    .hero-meta strong{color:#f4f7f8}.hero-meta{color:#9aa4af}
+    .art-card{background:linear-gradient(145deg,#111b2a,#080a10);border:1px solid #26364b;box-shadow:0 28px 90px rgba(0,0,0,.55)}
+    .art-card:before{background:radial-gradient(circle,rgba(0,200,255,.26),transparent 70%)}
+    .art-card:after{background:radial-gradient(circle,rgba(157,44,255,.22),transparent 70%)}
+    .art-sticker{background:var(--lime);color:#081006}.monogram{color:#eaf4ff;text-shadow:0 0 45px rgba(0,200,255,.2)}
+    .hero-logo{position:absolute;z-index:2;width:150px;height:150px;left:50%;top:50%;transform:translate(-50%,-50%);opacity:.96;filter:drop-shadow(0 12px 30px rgba(0,0,0,.5))}
+    .art-inner{z-index:3}.art-inner .monogram{opacity:.08}
+    .section{padding:100px 0}.section-head h2{color:#f5f7fa}
+    .about-main{background:linear-gradient(135deg,#111922,#0a0d12);border-color:#26323d}.about-main .eyebrow{color:var(--lime)}
+    .about-side,.approach-card,.skill,.explore-card,.project{background:linear-gradient(145deg,#10151c,#0b0e13);border-color:#222b35}
+    .chip,.project-tags span{background:#151b22;border-color:#29323c;color:#c0c8d1}
+    .skill{justify-content:flex-start;gap:18px;min-height:90px}.skill strong{color:#f4f7fa}.skill span{margin-left:auto}.skill-dot{background:var(--lime);box-shadow:0 0 0 5px rgba(182,255,69,.1)}
+    .explore-icon{background:#1a2812;color:var(--lime)}
+    .project-visual{background:linear-gradient(135deg,#111c2a,#172b35)!important;border-bottom:1px solid #26323d}
+    .project:nth-child(2) .project-visual{background:linear-gradient(135deg,#1a1025,#251c36)!important}
+    .project:nth-child(3) .project-visual{background:linear-gradient(135deg,#10201c,#172c26)!important}
+    .visual-orb{background:rgba(0,200,255,.38)!important;filter:blur(2px)}
+    .project:nth-child(2) .visual-orb{background:rgba(174,76,255,.45)!important}.project:nth-child(3) .visual-orb{background:rgba(182,255,69,.35)!important}
+    .project-status.live{color:var(--lime);background:#1b2912}.project-status.pending{color:#ffd17b;background:#2c2415}
+    .filter-btn{background:#10151c;border-color:#29323c;color:#aeb7c2}.filter-btn:hover,.filter-btn.active{background:var(--lime);border-color:var(--lime);color:#080b06}
+    .journey{border-color:#34404c}.journey-item:before{background:var(--lime);border-color:#050609;box-shadow:0 0 0 1px var(--lime),0 0 18px rgba(182,255,69,.25)}
+    .contact-panel{background:linear-gradient(120deg,#10202b,#101c27 55%,#172332);border:1px solid #2b3b4b;box-shadow:0 20px 70px rgba(0,0,0,.4)}
+    .contact-panel:after{background:radial-gradient(circle,rgba(182,255,69,.18),transparent 68%)}
+    .contact-panel .eyebrow{color:var(--lime)}.contact-panel .button{background:var(--lime);border-color:var(--lime);color:#081006}
+    .footer{border-top:1px solid #1d252e;color:#929ba6}.footer a{color:#e9eef2}
+    .back-top{background:var(--lime);color:#071006}
+    .reveal{transform:translateY(18px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}
+    .project:hover{border-color:#526b3a;box-shadow:0 22px 60px rgba(0,0,0,.42)}
+    .identity-card{display:flex;align-items:center;gap:13px;margin-top:28px;padding:12px 15px;width:max-content;max-width:100%;border:1px solid #29343d;border-radius:16px;background:rgba(13,17,23,.82);box-shadow:0 12px 35px rgba(0,0,0,.2)}
+    .identity-card img{width:52px;height:52px;border-radius:50%;flex:none}.identity-card div{display:grid;gap:2px}.identity-card strong{font:700 .9rem Manrope,sans-serif}.identity-card span,.identity-card small{font-size:.72rem;color:#a1acb7}.identity-card a{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:#0a66c2;color:white;font-weight:800;margin-left:8px}
+    .command-palette{position:fixed;inset:0;z-index:60;display:grid;place-items:start center;padding:15vh 18px 24px;background:rgba(0,0,0,.76);backdrop-filter:blur(12px);opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+    .command-palette.open{opacity:1;visibility:visible}.command-panel{width:min(520px,100%);padding:20px;border:1px solid #34414e;border-radius:20px;background:#0c1118;box-shadow:0 30px 100px rgba(0,0,0,.7)}
+    .command-head{display:flex;justify-content:space-between;align-items:center;color:var(--lime);font:500 .7rem 'DM Mono',monospace;letter-spacing:.08em}.command-head button{background:none;border:0;color:#eaf0f5;font-size:1.6rem;cursor:pointer}.command-hint{font-size:.8rem;color:#8f9aa7;margin:12px 0}
+    .command-panel>a{display:block;padding:12px 13px;border-radius:10px;color:#eaf0f5;border:1px solid transparent;font-size:.9rem}.command-panel>a:hover,.command-panel>a:focus{background:#172116;border-color:#435b2b;color:var(--lime)}.command-foot{display:flex;justify-content:space-between;margin-top:14px;padding-top:13px;border-top:1px solid #26313c;color:#8995a1;font-size:.7rem}.command-foot span{font-family:'DM Mono',monospace;color:#b7c0ca}
+    @media(max-width:650px){.nav-links{background:#0d1117;border-color:#29333e}.identity-card{width:100%}.hero-logo{width:120px;height:120px}.hero-art{min-height:300px}.art-card{max-width:290px}.section{padding:72px 0}}
+    @media(prefers-reduced-motion:reduce){.command-palette,.reveal{transition:none!important}}
+
   </style>
 </head>
 <body>
@@ -33,10 +82,10 @@
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <header class="site-header">
     <nav class="nav wrap" aria-label="Main navigation">
-      <a class="brand" href="#home"><span class="brand-mark">A.</span>ARPAN</a>
+      <a class="brand" href="#home"><img class="brand-logo" src="assets/arpan-logo.svg" alt=""> ARPAN<span class="brand-dot">.</span></a>
       <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
       <div class="nav-links" id="navLinks">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#exploring">Learning lab</a><a href="#approach">Approach</a><a href="#journey">Journey</a>
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#exploring">Learning lab</a><a href="#approach">Approach</a><a href="#journey">Journey</a><a href="https://www.linkedin.com/in/arpan-goswami-867654439/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       </div>
       <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
     </nav>
@@ -59,9 +108,10 @@
           <div><strong>Explore</strong>Web & programming</div>
           <div><strong>Learn</strong>Every iteration</div>
         </div>
+        <div class="identity-card reveal"><img src="assets/arpan-logo.svg" alt="Arpan Goswami web developer logo"><div><strong>Arpan Goswami</strong><span>Student · Aspiring Web Developer</span><small>Purulia, West Bengal, India</small></div><a href="https://www.linkedin.com/in/arpan-goswami-867654439/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">in ↗</a></div>
       </div>
       <div class="hero-art reveal" aria-label="Abstract monogram artwork">
-        <div class="art-card">
+        <div class="art-card"><img class="hero-logo" src="assets/arpan-logo.svg" alt="Arpan Goswami personal developer logo">
           <div class="art-sticker">IDEAS<br>INTO<br>REALITY ✳</div>
           <div class="art-inner">
             <div class="art-top"><span>PERSONAL PORTFOLIO</span><span>2026—</span></div>
@@ -175,12 +225,12 @@
     </section>
 
     <section class="section wrap" id="contact">
-      <div class="contact-panel reveal"><div class="eyebrow">07 / Say hello</div><h2>Have an idea?<br>Let's connect.</h2><p>Interested in a project or simply want to say hello? Find me through the links below.</p><a class="button" href="mailto:exe.arpan45@gmail.com">Send me an email <span>↗</span></a><div style="display:flex;gap:20px;flex-wrap:wrap;margin-top:28px;font-size:.85rem"><a href="https://github.com/exearpan45" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.instagram.com/_arpan.x/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></div>
+      <div class="contact-panel reveal"><div class="eyebrow">07 / Say hello</div><h2>Have an idea?<br>Let's connect.</h2><p>Interested in a project or simply want to say hello? Find me through the links below.</p><a class="button" href="mailto:exe.arpan45@gmail.com">Send me an email <span>↗</span></a><div style="display:flex;gap:20px;flex-wrap:wrap;margin-top:28px;font-size:.85rem"><a href="https://github.com/exearpan45" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.instagram.com/_arpan.x/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.linkedin.com/in/arpan-goswami-867654439/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
     </section>
   </main>
 
   <footer class="footer wrap"><span>© 2026 Arpan Goswami. All rights reserved.</span><a href="#home">Back to the top ↑</a><span class="mono">DESIGNED WITH CURIOSITY.</span></footer>
-  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <div class="command-palette" id="commandPalette" aria-hidden="true"><div class="command-panel" role="dialog" aria-modal="true" aria-label="Portfolio command menu"><div class="command-head"><span>ARPAN / QUICK NAVIGATION</span><button id="commandClose" type="button" aria-label="Close command menu">×</button></div><p class="command-hint">Choose a destination · Press Esc to close</p><a href="#home">01 — Home</a><a href="#about">02 — About</a><a href="#skills">03 — Skills</a><a href="#projects">04 — Projects</a><a href="#journey">05 — Journey</a><a href="#contact">06 — Contact</a><div class="command-foot">Built with curiosity. <span>CTRL / ⌘ + K</span></div></div></div><button class="back-top" id="backTop" aria-label="Back to top">↑</button>
   <script>
     const menuToggle=document.getElementById('menuToggle');
     const navLinks=document.getElementById('navLinks');
@@ -204,6 +254,20 @@
     const backTop=document.getElementById('backTop');
     window.addEventListener('scroll',()=>backTop.classList.toggle('show',window.scrollY>550),{passive:true});
     backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+    // Lightweight keyboard command palette: Ctrl/Cmd + K.
+    const commandPalette=document.getElementById('commandPalette');
+    const commandClose=document.getElementById('commandClose');
+    const closeCommands=()=>{commandPalette.classList.remove('open');commandPalette.setAttribute('aria-hidden','true');};
+    const openCommands=()=>{commandPalette.classList.add('open');commandPalette.setAttribute('aria-hidden','false');commandClose.focus();};
+    document.addEventListener('keydown',event=>{
+      if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k'){event.preventDefault();openCommands();}
+      if(event.key==='Escape')closeCommands();
+    });
+    commandClose.addEventListener('click',closeCommands);
+    commandPalette.addEventListener('click',event=>{if(event.target===commandPalette)closeCommands();});
+    commandPalette.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeCommands));
+
   </script>
 </body>
 </html>
