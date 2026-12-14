@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs><linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00c8ff"/><stop offset=".52" stop-color="#315bff"/><stop offset="1" stop-color="#b12cff"/></linearGradient><linearGradient id="mark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00d9ff"/><stop offset=".58" stop-color="#246dff"/><stop offset="1" stop-color="#a52cff"/></linearGradient></defs>
+<circle cx="256" cy="256" r="246" fill="#03050d" stroke="#f3f6ff" stroke-width="8"/>
+<circle cx="256" cy="256" r="216" fill="none" stroke="url(#ring)" stroke-width="8"/>
+<path d="M92 322 205 119l76 136h-69l-16-28-42 75z" fill="url(#mark)"/>
+<path d="M253 152h74c62 0 105 39 105 91s-43 91-105 91h-63l40-57h24c24 0 40-13 40-34s-16-34-40-34h-75z" fill="url(#mark)"/>
+<path d="M279 233h20l-18 22h-20zm31 0h20l-18 22h-20z" fill="none" stroke="#07101f" stroke-width="8" stroke-linecap="round"/>
+<text x="256" y="391" text-anchor="middle" fill="#f6f8ff" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="8">WEB DEVELOPER</text>
+<text x="256" y="425" text-anchor="middle" fill="#9aa8c8" font-family="Arial,sans-serif" font-size="13" letter-spacing="5">BUILD · CREATE · EXPLORE</text>
+</svg>
