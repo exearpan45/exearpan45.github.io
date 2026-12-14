@@ -75,6 +75,36 @@
     @media(max-width:650px){.nav-links{background:#0d1117;border-color:#29333e}.identity-card{width:100%}.hero-logo{width:120px;height:120px}.hero-art{min-height:300px}.art-card{max-width:290px}.section{padding:72px 0}}
     @media(prefers-reduced-motion:reduce){.command-palette,.reveal{transition:none!important}}
 
+  
+    .focus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .focus-card{position:relative;overflow:hidden;padding:25px;border:1px solid #26313c;border-radius:18px;background:linear-gradient(145deg,#101720,#0a0e13);min-height:180px;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+    .focus-card:hover{transform:translateY(-5px);border-color:#607d3a;box-shadow:0 16px 38px rgba(0,0,0,.28)}
+    .focus-card .focus-index{font:500 .68rem "DM Mono",monospace;color:var(--lime);letter-spacing:.1em}
+    .focus-card h3{font:700 1.12rem Manrope,sans-serif;margin:20px 0 8px}
+    .focus-card p{font-size:.86rem;color:var(--muted);margin:0;max-width:34ch}
+    .focus-card:after{content:"";position:absolute;width:130px;height:130px;right:-65px;bottom:-75px;border-radius:50%;background:radial-gradient(circle,rgba(182,255,69,.13),transparent 70%);pointer-events:none}
+    body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(130,160,190,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(130,160,190,.09) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 88%)}
+    .project,.focus-card,.explore-card,.approach-card{position:relative}
+    .project:before,.explore-card:before,.approach-card:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .2s;background:radial-gradient(360px circle at var(--spot-x,50%) var(--spot-y,50%),rgba(182,255,69,.11),transparent 65%)}
+    .project:hover:before,.explore-card:hover:before,.approach-card:hover:before{opacity:1}
+    .terminal-launch{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:9px 13px;border:1px solid #303b47;border-radius:999px;background:#0d1319;color:#c9d3dd;font:500 .72rem "DM Mono",monospace;cursor:pointer}
+    .terminal-launch:hover{border-color:var(--lime);color:var(--lime)}
+    .terminal-overlay{position:fixed;inset:0;z-index:60;display:none;place-items:center;padding:20px;background:rgba(0,0,0,.72);backdrop-filter:blur(8px)}
+    .terminal-overlay.open{display:grid}
+    .terminal-window{width:min(650px,100%);max-height:min(620px,85vh);display:flex;flex-direction:column;overflow:hidden;border:1px solid #34414e;border-radius:18px;background:#080c11;box-shadow:0 30px 100px rgba(0,0,0,.65)}
+    .terminal-titlebar{display:flex;align-items:center;justify-content:space-between;padding:13px 16px;border-bottom:1px solid #202a34;color:#aeb9c4;font:500 .72rem "DM Mono",monospace}
+    .terminal-titlebar button{border:0;background:none;color:#aeb9c4;font-size:1.4rem;cursor:pointer}
+    .terminal-output{min-height:210px;max-height:48vh;overflow:auto;padding:18px 18px 8px;color:#cbd5df;font:.82rem/1.8 "DM Mono",monospace;white-space:pre-wrap}
+    .terminal-output .terminal-accent{color:var(--lime)}
+    .terminal-form{display:flex;align-items:center;gap:10px;padding:12px 18px 18px;border-top:1px solid #202a34}
+    .terminal-prompt{color:var(--lime);font:500 .82rem "DM Mono",monospace}
+    .terminal-form input{min-width:0;flex:1;border:0;outline:0;background:transparent;color:#f1f5f9;font:.85rem "DM Mono",monospace}
+    .terminal-form input:focus-visible{outline:2px solid var(--lime);outline-offset:5px;border-radius:3px}
+    .terminal-hint{padding:0 18px 14px;color:#75818d;font-size:.68rem}
+    @media(max-width:820px){.focus-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:650px){.focus-grid{grid-template-columns:1fr}.terminal-overlay{padding:10px}.terminal-window{max-height:90vh}.terminal-output{min-height:180px}}
+    @media(prefers-reduced-motion:reduce){.focus-card,.project:before,.explore-card:before,.approach-card:before{transition:none!important}.focus-card:hover{transform:none}}
+
   </style>
 </head>
 <body>
@@ -147,6 +177,17 @@
         <article class="explore-card reveal"><div class="explore-icon">⟨/⟩</div><h3>Programming logic</h3><p>Building confidence with Python, problem-solving and writing cleaner code.</p><span class="mini-label">PYTHON · LOGIC</span></article>
         <article class="explore-card reveal"><div class="explore-icon">✳</div><h3>Ideas into projects</h3><p>Learning by shipping small experiments, finding rough edges and making them better.</p><span class="mini-label">BUILD · TEST · IMPROVE</span></article>
       </div>
+    </section>
+
+
+    <section class="section wrap" id="currently-working">
+      <div class="section-head reveal"><div><div class="eyebrow">04 / Current focus</div><h2>What I'm working<br>on right now.</h2></div><p>A snapshot of the areas getting my attention. This is a manually maintained focus list, not live activity tracking.</p></div>
+      <div class="focus-grid">
+        <article class="focus-card reveal"><span class="focus-index">FOCUS 01</span><h3>NOVA Tools</h3><p>Improving a practical web tools platform, its usability, performance and overall experience.</p></article>
+        <article class="focus-card reveal"><span class="focus-index">FOCUS 02</span><h3>Web development</h3><p>Strengthening HTML, CSS and JavaScript through responsive interfaces and hands-on projects.</p></article>
+        <article class="focus-card reveal"><span class="focus-index">FOCUS 03</span><h3>Python & problem-solving</h3><p>Building programming fundamentals and learning to break larger problems into smaller steps.</p></article>
+      </div>
+      <button class="terminal-launch" type="button" id="terminalOpen">⌘ Open interactive terminal <span>·</span> <span>SHIFT + BACKQUOTE</span></button>
     </section>
 
     <section class="section wrap" id="approach">
@@ -230,6 +271,17 @@
   </main>
 
   <footer class="footer wrap"><span>© 2026 Arpan Goswami. All rights reserved.</span><a href="#home">Back to the top ↑</a><span class="mono">DESIGNED WITH CURIOSITY.</span></footer>
+
+  <div class="terminal-overlay" id="terminalOverlay" aria-hidden="true">
+    <section class="terminal-window" role="dialog" aria-modal="true" aria-label="Interactive portfolio terminal">
+      <div class="terminal-titlebar"><span>ARPAN@PORTFOLIO:~</span><button id="terminalClose" type="button" aria-label="Close terminal">×</button></div>
+      <div class="terminal-output" id="terminalOutput" aria-live="polite">Welcome to Arpan's portfolio terminal.
+Type help to see available commands.</div>
+      <form class="terminal-form" id="terminalForm"><label class="terminal-prompt" for="terminalInput">visitor@arpan:~$</label><input id="terminalInput" autocomplete="off" spellcheck="false" aria-label="Enter a terminal command" placeholder="try: help"></form>
+      <div class="terminal-hint">Commands: help · about · projects · skills · focus · contact · clear · exit</div>
+    </section>
+  </div>
+
   <div class="command-palette" id="commandPalette" aria-hidden="true"><div class="command-panel" role="dialog" aria-modal="true" aria-label="Portfolio command menu"><div class="command-head"><span>ARPAN / QUICK NAVIGATION</span><button id="commandClose" type="button" aria-label="Close command menu">×</button></div><p class="command-hint">Choose a destination · Press Esc to close</p><a href="#home">01 — Home</a><a href="#about">02 — About</a><a href="#skills">03 — Skills</a><a href="#projects">04 — Projects</a><a href="#journey">05 — Journey</a><a href="#contact">06 — Contact</a><div class="command-foot">Built with curiosity. <span>CTRL / ⌘ + K</span></div></div></div><button class="back-top" id="backTop" aria-label="Back to top">↑</button>
   <script>
     const menuToggle=document.getElementById('menuToggle');
@@ -267,6 +319,58 @@
     commandClose.addEventListener('click',closeCommands);
     commandPalette.addEventListener('click',event=>{if(event.target===commandPalette)closeCommands();});
     commandPalette.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeCommands));
+
+
+    const terminalOverlay=document.getElementById('terminalOverlay');
+    const terminalOpen=document.getElementById('terminalOpen');
+    const terminalClose=document.getElementById('terminalClose');
+    const terminalForm=document.getElementById('terminalForm');
+    const terminalInput=document.getElementById('terminalInput');
+    const terminalOutput=document.getElementById('terminalOutput');
+    const terminalCommands={
+      help:()=> 'Available commands:\\nabout — learn about Arpan\\nprojects — jump to selected projects\\nskills — view the skills hub\\nfocus — view current focus\\ncontact — find contact links\\nclear — clear this terminal\\nexit — close terminal',
+      about:()=>{location.hash='about';return 'Opening the about section…';},
+      projects:()=>{location.hash='projects';return 'Opening selected projects…';},
+      skills:()=>{location.hash='skills';return 'Opening the skills hub…';},
+      focus:()=>{location.hash='currently-working';return 'Opening the current focus section…';},
+      contact:()=>{location.hash='contact';return 'Opening contact links…';}
+    };
+    const openTerminal=()=>{terminalOverlay.classList.add('open');terminalOverlay.setAttribute('aria-hidden','false');terminalInput.focus();};
+    const closeTerminal=()=>{terminalOverlay.classList.remove('open');terminalOverlay.setAttribute('aria-hidden','true');terminalOpen.focus();};
+    terminalOpen.addEventListener('click',openTerminal);
+    terminalClose.addEventListener('click',closeTerminal);
+    terminalOverlay.addEventListener('click',event=>{if(event.target===terminalOverlay)closeTerminal();});
+    terminalForm.addEventListener('submit',event=>{
+      event.preventDefault();
+      const command=terminalInput.value.trim().toLowerCase();
+      if(!command)return;
+      const line=document.createElement('div');
+      line.textContent='visitor@arpan:~$ '+command;
+      terminalOutput.appendChild(line);
+      if(command==='clear'){terminalOutput.textContent='Terminal cleared. Type help to see commands.';}
+      else if(command==='exit'){closeTerminal();}
+      else{
+        const result=terminalCommands[command];
+        const response=document.createElement('div');
+        response.textContent=result?result():'Command not found. Type help for available commands.';
+        terminalOutput.appendChild(response);
+      }
+      terminalInput.value='';
+      terminalOutput.scrollTop=terminalOutput.scrollHeight;
+    });
+    document.addEventListener('keydown',event=>{
+      if(event.shiftKey&&event.code==='Backquote'&&!event.ctrlKey&&!event.metaKey&&!event.altKey){
+        const tag=document.activeElement?.tagName;
+        if(tag!=='INPUT'&&tag!=='TEXTAREA'){event.preventDefault();openTerminal();}
+      }
+    });
+    document.querySelectorAll('.project,.explore-card,.approach-card').forEach(card=>{
+      card.addEventListener('pointermove',event=>{
+        const rect=card.getBoundingClientRect();
+        card.style.setProperty('--spot-x',(event.clientX-rect.left)+'px');
+        card.style.setProperty('--spot-y',(event.clientY-rect.top)+'px');
+      },{passive:true});
+    });
 
   </script>
 </body>
