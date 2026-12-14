@@ -115,7 +115,7 @@
       <a class="brand" href="#home"><img class="brand-logo" src="assets/arpan-logo.svg" alt=""> ARPAN<span class="brand-dot">.</span></a>
       <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
       <div class="nav-links" id="navLinks">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#exploring">Learning lab</a><a href="#approach">Approach</a><a href="#journey">Journey</a>
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#exploring">Learning lab</a><a href="#currently-working">Current focus</a><a href="#approach">Approach</a><a href="#journey">Journey</a>
       </div>
       <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
     </nav>
@@ -282,7 +282,7 @@ Type help to see available commands.</div>
     </section>
   </div>
 
-  <div class="command-palette" id="commandPalette" aria-hidden="true"><div class="command-panel" role="dialog" aria-modal="true" aria-label="Portfolio command menu"><div class="command-head"><span>ARPAN / QUICK NAVIGATION</span><button id="commandClose" type="button" aria-label="Close command menu">×</button></div><p class="command-hint">Choose a destination · Press Esc to close</p><a href="#home">01 — Home</a><a href="#about">02 — About</a><a href="#skills">03 — Skills</a><a href="#projects">04 — Projects</a><a href="#journey">05 — Journey</a><a href="#contact">06 — Contact</a><div class="command-foot">Built with curiosity. <span>CTRL / ⌘ + K</span></div></div></div><button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <div class="command-palette" id="commandPalette" aria-hidden="true"><div class="command-panel" role="dialog" aria-modal="true" aria-label="Portfolio command menu"><div class="command-head"><span>ARPAN / QUICK NAVIGATION</span><button id="commandClose" type="button" aria-label="Close command menu">×</button></div><p class="command-hint">Choose a destination · Press Esc to close</p><a href="#home">01 — Home</a><a href="#about">02 — About</a><a href="#skills">03 — Skills</a><a href="#projects">04 — Projects</a><a href="#currently-working">05 — Current focus</a><a href="#journey">06 — Journey</a><a href="#contact">07 — Contact</a><a href="#" id="terminalPaletteOpen">Open interactive terminal</a><div class="command-foot">Built with curiosity. <span>CTRL / ⌘ + K</span></div></div></div><button class="back-top" id="backTop" aria-label="Back to top">↑</button>
   <script>
     const menuToggle=document.getElementById('menuToggle');
     const navLinks=document.getElementById('navLinks');
@@ -339,6 +339,8 @@ Type help to see available commands.</div>
     const closeTerminal=()=>{terminalOverlay.classList.remove('open');terminalOverlay.setAttribute('aria-hidden','true');terminalOpen.focus();};
     terminalOpen.addEventListener('click',openTerminal);
     terminalClose.addEventListener('click',closeTerminal);
+    terminalInput.addEventListener('keydown',event=>{if(event.key==='Escape')closeTerminal();});
+    document.getElementById('terminalPaletteOpen').addEventListener('click',event=>{event.preventDefault();closeCommands();openTerminal();});
     terminalOverlay.addEventListener('click',event=>{if(event.target===terminalOverlay)closeTerminal();});
     terminalForm.addEventListener('submit',event=>{
       event.preventDefault();
